@@ -1,0 +1,1 @@
+# Respaldos y datos locales\n*.json\n*.zip\n*.tar.gz\n.env\n.env.*\n.DS_Store\nnode_modules/\n
